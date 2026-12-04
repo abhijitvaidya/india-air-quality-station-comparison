@@ -41,6 +41,7 @@ run code/31_airport_paired_pm25.py
 run code/32_sampling_bounds.py
 run code/33_ardhali_record_checks.py
 run code/34_pm_ratio_within_month.py
+run code/35_satellite_version_groups.py
 # Tables and figures
 run code/40_make_tables.py
 run code/41_make_figures.py

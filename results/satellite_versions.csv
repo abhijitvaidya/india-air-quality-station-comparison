@@ -1,0 +1,13 @@
+set,group,stations,station_months,station_pct,satellite_pct,ratio_pct,ratio_lo,ratio_hi,share_not_shown_pct,share_lo,share_hi
+"V6.GL.03, own station-months",Uttar Pradesh,56.0,2947.0,-46.83,-19.03,-34.33,-46.74,-22.47,66.58,54.9,76.52
+"V6.GL.03, own station-months",Rest of India,487.0,20838.0,-18.93,-12.9,-6.93,-14.0,-1.8,34.21,10.79,56.38
+"V6.GL.03, own station-months",Uttar Pradesh minus rest (points),,,,,-27.41,-40.56,-13.86,,,
+"V5.GL.06, own station-months",Uttar Pradesh,53.0,2870.0,-46.91,-23.88,-30.25,-42.51,-19.55,56.91,44.84,68.13
+"V5.GL.06, own station-months",Rest of India,413.0,18542.0,-18.34,-16.14,-2.62,-9.43,2.02,13.1,-11.68,38.64
+"V5.GL.06, own station-months",Uttar Pradesh minus rest (points),,,,,-27.63,-40.56,-14.74,,,
+"V6.GL.03, common station-months",Uttar Pradesh,53.0,2870.0,-46.91,-18.98,-34.47,-46.32,-22.8,66.76,55.29,75.99
+"V6.GL.03, common station-months",Rest of India,413.0,18542.0,-18.34,-13.35,-5.76,-12.85,-1.09,29.28,6.37,52.6
+"V6.GL.03, common station-months",Uttar Pradesh minus rest (points),,,,,-28.71,-41.19,-15.14,,,
+"V5.GL.06, common station-months",Uttar Pradesh,53.0,2870.0,-46.91,-23.88,-30.25,-41.75,-18.82,56.91,44.32,67.86
+"V5.GL.06, common station-months",Rest of India,413.0,18542.0,-18.34,-16.14,-2.62,-9.37,1.83,13.1,-10.4,38.71
+"V5.GL.06, common station-months",Uttar Pradesh minus rest (points),,,,,-27.63,-40.16,-14.35,,,

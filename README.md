@@ -64,6 +64,7 @@ Scripts 05 and 06 rebuild `data/derived/` from the raw downloads; the included f
 | `30_airport_visibility.py`, `31_airport_paired_pm25.py` | Airport visibility | 4.5; Table C1 |
 | `32_sampling_bounds.py` | Manual and continuous PM10 under different sampling days | 3.5, 4.6; Tables D2, D3 |
 | `33_ardhali_record_checks.py`, `34_pm_ratio_within_month.py` | Checks on the Ardhali Bazar record | 4.5; Appendix G |
+| `35_satellite_version_groups.py` | Group comparison with the earlier satellite version; share of the station decline not shown by the satellite estimate (added 5 December 2026 for the revised manuscript) | Revised manuscript: 4.1, 6; Table S1.9 |
 | `40_make_tables.py`, `41_make_figures.py` | Tables and figures | |
 
 Shared modules: `paths.py` (file locations), `common.py` (the paired station and satellite table), `two_period.py`
